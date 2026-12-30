@@ -1,5 +1,7 @@
 # G_x and conjugate points — visualizer
 
+**Go to https://cconn30.github.io/gx-visualizer/ to access the visualizer.**
+
 Interactive page for the Monard–Qi disks (D_R, g_κ), g_κ = (1+κr²)² dr² + r² dθ² (see [this paper](https://arxiv.org/abs/2510.09518)) to supplement my current study of transport twistor space techniques to show that disks with conjugate points have nonzero (0,1)-Dolbeault cohomology.
 This visualizer shows the curves G_x ⊂ 𝒢 = [−R,R]_p × S¹_ϑ of geodesics through a point x, and that
 G_x, G_y are tangent at γ iff x, y are conjugate along γ (κ u_x u_y = −(1+κp²)).
